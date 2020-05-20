@@ -29,3 +29,10 @@
 ### Wat werkt wel al goed?
 - De informatie buttons bij de tickets werkt fijn voor zowel screen reader als toetsenbord. Kan gemist worden als je met de pijltjes navigeert, dit moeten we beter testen om het vast te stellen. 
 - De componenten waarin je een keuze kan maken met radio buttons werken goed. Dit zijn bijvoorbeeld het kiezen van je rondleiding, het selecteren van een tijd op een dag en het doneren.
+
+### To do 
+
+- [ ] Skip button beter bij de navigatie knop
+- [ ] Verschil laten horen in oude en nieuwe prijzen bij de groepssamenstelling
+- [ ] in de dropdown horen wat de focus is, groepssamenstelling
+- [ ] 
