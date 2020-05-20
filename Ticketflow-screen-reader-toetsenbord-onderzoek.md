@@ -35,4 +35,6 @@
 - [ ] Skip button beter bij de navigatie knop
 - [ ] Verschil laten horen in oude en nieuwe prijzen bij de groepssamenstelling
 - [ ] in de dropdown horen wat de focus is, groepssamenstelling
-- [ ] 
+- [ ] Subtotaal anders, het is onduidelijk als je blind/slechtziend bent, groepssamenstelling
+- [ ] Verticale lijnen weg, leid af van de content die belangrijk is, rondleiding keuzes
+- [ ] de hele data picker moet helemaal anders
