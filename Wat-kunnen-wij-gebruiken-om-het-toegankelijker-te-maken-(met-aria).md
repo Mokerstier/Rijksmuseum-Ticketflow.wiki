@@ -1,0 +1,55 @@
+Dingen die we kunnen toevoegen: 
+> hier kan je alles vinden over aria: https://www.w3.org/TR/html-aria/#:~:text=ARIA%20in%20HTML%20is%20a,subject%20to%20change%20without%20notice.
+
+#### aria-current="page"
+##### Voor de huidige pagina
+zo kan je weten wat de huidige pagina is waar je nu op bent. Er word voorgelezen welke pagina diegene nu op staat.
+Handig voor onze pagina's/stappen. 
+
+Met aria-current heb je og meer keuzes zoals locatie, tijd, dag zodat het bijvoorbeeld in een kalender daar gelijk de focus is: http://design-patterns.tink.uk/aria-current/#:~:text=The%20aria%2Dcurrent%20attribute%20indicates,be%20set%20to%20%22true%22.
+
+#### aria-controls 
+##### Voor totaal en aantal prijzen & misschien date picker
+Zo kan iemand horen of iets in verbinding staat met iets anders, zoals wat wij hebben met de prijzen en totaal prijzen. Dit werkt met id's en het kan zijn dat hierdoor de focus verplaatst. Ook is dit misschien handig in onze date picker omdat elke keuze weer invloed heeft op het volgende en ze elkaar hierin triggeren. 
+
+https://tink.uk/using-the-aria-controls-attribute/
+
+#### aria-describedby 
+##### handig voor algemeen
+Dit beschrijft een element of meerdere elementen. Ook dit werkt met ID's. MDN had een goed voorbeeld. Hier zie je dat de buitenste div word beschreven door de p met gelinkte ID's
+```html
+<div role="application" aria-labelledby="calendar" aria-describedby="info">
+    <h1 id="calendar">Calendar</h1>
+    <p id="info">
+        This calendar shows the game schedule for the Boston Red Sox.
+    </p>
+    <div role="grid">
+        ...
+    </div>
+</div>
+```
+https://www.w3.org/TR/wai-aria-1.1/#aria-describedby
+https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_aria-describedby_attribute
+
+#### aria-disabled 
+##### navigatie & "ga verder" knop
+Hiermee kan de screenreader aan geven dat er een knop of link is, alleen dat deze (nog) niet beschikbaar is. Dit kunnen wij goed gebruiken in de navigatie maar ook in de "ga verder" knoppen als nog niet alles is in gevuld. In dit (https://a11y-101.com/development/aria-disabled) artikel staat hoe we ervoor kunnen zorgen dat als iets in een form veranderd dat de aria veranderd en dat de gebruiker hie rop de hoogde word gesteld. Zij gebruiken hiervoor aria-live="assertive" maar je kan beter aria-live="polite" gebruiken. Deze leest pas de knop voor zodra iemand klaar is met typen of klikken. Het eerste word gelijk geactiveerd wat misschien rommelig kan klinken. 
+
+https://www.w3.org/TR/wai-aria-1.1/#aria-disabled
+
+#### aria-invalid
+##### Voor formulieren die niet goed zijn ingevuld 
+Dit geeft aan wanneer een input niet goed is ingevuld. Deze melding heeft verschillende feedbacks punten zoals false, true, grammer en spelling. Alles wat daarbuiten valt moet onder true vallen. NDM geeft een aantal voorbeelden hoe je dit kan gaan toepassen: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_aria-invalid_attribute
+
+#### aria-label
+##### Voor de plus/min knoppen, (totaal)prijzen, donaties
+Dit zorgt ervoor dat je meer content kan geven zonder dat het zichtbaar word op de pagina. Als de teksten wel zichtbaar moeten worden, moeten we labelledby gebruiken. Dit is voor ons heel handig voor de prijzen en plus/min knoppen. 
+
+#### aria-labelledby
+##### Om de relatie tussen labels en inputs aan te geven
+Dit verschilt niet veel van de descripedby. Het legt de relatie tussen verschillende elementen die met elkaar te maken hebben. Dit kan ook handig zijn voor formulieren, inputs en labels zodat gebruikers altijd weten welke bij elkaar horen. Hier staan een aantal voorbeelden van hoe je het kan gebruiken: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_aria-labelledby_attribute Voor ons is het misschien handig om deze te gebruiken om de relatie tussen inputs en labels te leggen. 
+
+#### Error messages
+##### voor required inputs in onze formulieren
+In dit artikel word er uitgelegd hoe we met error messages en screenreader om kunnen gaan. Er worden 2 manier uitgelicht die voor ons wellicht handig zijn
+https://hiddedevries.nl/en/blog/2017-04-04-how-to-make-inline-error-messages-accessible
