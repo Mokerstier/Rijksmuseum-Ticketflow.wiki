@@ -1,6 +1,6 @@
-Dingen die we kunnen toevoegen: 
 > hier kan je alles vinden over aria: https://www.w3.org/TR/html-aria/#:~:text=ARIA%20in%20HTML%20is%20a,subject%20to%20change%20without%20notice.
 
+## Dingen die we kunnen toevoegen: 
 ### aria-current="page"
 ##### Voor de huidige pagina
 zo kan je weten wat de huidige pagina is waar je nu op bent. Er word voorgelezen welke pagina diegene nu op staat.
