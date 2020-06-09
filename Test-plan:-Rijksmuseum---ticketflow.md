@@ -10,7 +10,7 @@ Wij willen tijdens onze tests vooral focussen op de toegankelijkheid en vriendel
 Wij willen ons echt focussen op mensen met een visuele beperking, die gebruik maken van de screenreader. Wij hoeven namelijk niet te weten of het ontwerp er mooi uitziet. Wij willen graag weten of het ontwerp mooi klinkt. 
 
 ### Hoe gaan wij testen?
-Het testen doen wij remote via Bongo of een andere virtuele meeting room. Ons voorkeur gaat uit naar Bongo omdat je de call daar op kan nemen. Dit gaat wel in overleg met de tester. 
+Het testen doen wij remote via Google Meet. Dit willen we nog wel even testen met de screenreader. Onze tweede optie is Whereby.
 
 Een van ons houd het woord en “begeleid” de tester erdoor heen. Diegene zal ook door vragen als dat nodig is. De andere zullen notuleren. Aan hen is het de taak momenten op te schrijven waar het anders ging dan wij verwachten en wat de tester deed en dacht. Ook is het voor hen belangrijk dat zij opschrijven wat de testen allemaal zegt zodat we hier later op kunnen reflecteren. 
 
