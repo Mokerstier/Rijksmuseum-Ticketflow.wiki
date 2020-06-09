@@ -1,6 +1,3 @@
-# Test plan 
-## Rijksmuseum - ticketflow 
-
 ### Omschrijving project 
 Dit is een prototype van de ticketflow van het Rijksmuseum. Dit zijn de stappen die iemand moet doorlopen om een ticket online te bestellen zodat diegene naar het museum kan. 
 
