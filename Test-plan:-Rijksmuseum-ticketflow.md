@@ -16,11 +16,11 @@ Een van ons houd het woord en “begeleid” de tester erdoor heen. Diegene zal 
 
 ### Introductie voor het testen
 Dit zijn de punten die we willen vertellen voordat we beginnen met testen: 
-Onszelf voorstellen
-Onze opdracht/prototype uitleggen
-Vragen of we het gesprek kunnen opnemen
-Vragen of hij/zij hardop kan nadenken
-Vertellen dat hij/zij mag falen en dat kritiek juist is wat we willen. (Als iets onduidelijk is ligt het niet aan hem maar aan ons)
+- Onszelf voorstellen
+- Onze opdracht/prototype uitleggen
+- Vragen of we het gesprek kunnen opnemen
+- Vragen of hij/zij hardop kan nadenken
+- Vertellen dat hij/zij mag falen en dat kritiek juist is wat we willen. (Als iets onduidelijk is ligt het niet aan hem maar aan ons)
 
 ### Scenario
 Je wilt graag met je 2 kleine kinderen (een van 10 jaar en een van 8 jaar) naar het museum. Dit doe je wel vaker en je hebt daarom ook een museum jaarkaart. Je zou graag na schooltijd met je kinderen die kant op willen gaan. Je hoeft geen rondleiding te nemen. 
