@@ -1,6 +1,6 @@
 > Getest op woensdag 10 juni 2020. 
 
-## Wie is Hannes
+### Wie is Hannes
 Hannes is een man die in de loop van zijn leven blind is geworden. Hij was vroeger fotograaf tot hij blind werd. Hierdoor moest hij ook noodgedwongen met de screenreader werken. De screenreader gaat hem niet altijd even gemakkelijk af, en begrijpelijk ook! Dit maakt hem een interessante tester. Veel mensen zijn afhankelijk van een screenreader en veel zijn daar ook niet altijd even goed in. 
 
 Het testen met hannes ging heel goed. Of eigenlijk niet maar dat maakte het juist goed. Hannes was onze eerste tester en hij liep al heel snel tegen dingen aan die wij ook niet zagen aankomen. Dit maakte het een hele interessante, goede testsessie waar wij veel aan hebben gehad. 
