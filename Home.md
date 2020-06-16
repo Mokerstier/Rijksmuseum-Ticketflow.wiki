@@ -4,7 +4,7 @@
 ## Notities van het testen 
 - [Het testplan](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Test-plan:-Rijksmuseum-ticketflow)
 - [Hannes](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Testen-met-Hannes)
-- [Roger]()
+- [Roger](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Testen-met-Roger)
 - [Jesse]()
 
 ## Onderzoeken
