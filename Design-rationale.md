@@ -3,6 +3,7 @@ Redesign de ticketflow van Rijksmuseum en zorg dat deze eenvoudig en voor iedere
 
 ## Inhoudsopgave
 * [De opdracht](#De-opdracht)
+* [Wie? Wat? Waar?](#Wie?-Wat?-Waar?)
 * [Het probleem](#Het-probleem)
 * [Concept](#Concept)
 * [De oplossingen](#De-oplossingen)
