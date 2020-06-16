@@ -5,7 +5,7 @@
 - [Het testplan](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Test-plan:-Rijksmuseum-ticketflow)
 - [Hannes](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Testen-met-Hannes)
 - [Roger](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Testen-met-Roger)
-- [Jesse]()
+- [Jesse](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Testen-met-Jesse)
 
 ## Onderzoeken
 - [Screenreader onderzoek van de huidige ticketflow](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Ticketflow-screen-reader-toetsenbord-onderzoek)
