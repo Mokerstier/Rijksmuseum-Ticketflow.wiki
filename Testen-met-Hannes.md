@@ -1,4 +1,4 @@
-> Getest op woensdag 10 juni 2020. 
+> Getest op woensdag 10 juni 2020 met de screenreader: JAWS
 
 ### Wie is Hannes
 Hannes is een man die in de loop van zijn leven blind is geworden. Hij was vroeger fotograaf tot hij blind werd. Hierdoor moest hij ook noodgedwongen met de screenreader werken. De screenreader gaat hem niet altijd even gemakkelijk af, en begrijpelijk ook! Dit maakt hem een interessante tester. Veel mensen zijn afhankelijk van een screenreader en veel zijn daar ook niet altijd even goed in. 
