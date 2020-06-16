@@ -1,1 +1,15 @@
-Welcome to the Rijksmuseum-Ticketflow wiki!
+## De design rationale
+- [Lees hier de design rationale](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Design-rationale)
+
+## Notities van het testen 
+- [Het testplan](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Test-plan:-Rijksmuseum-ticketflow)
+- [Hannes]()
+- [Roger]()
+- [Jesse]()
+
+## Onderzoeken
+- [Screenreader onderzoek van de huidige ticketflow](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Ticketflow-screen-reader-toetsenbord-onderzoek)
+- [Aria onderzoek, welke kunnen wij gebruiken voor in het project?](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Wat-kunnen-wij-gebruiken-om-het-toegankelijker-te-maken-(met-aria))
+
+## Overig
+
