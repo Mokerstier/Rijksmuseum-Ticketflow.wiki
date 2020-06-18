@@ -14,6 +14,8 @@ Redesign de ticketflow van Rijksmuseum en zorg dat deze eenvoudig en voor iedere
    * [De flow van de ticketstraat](#De-flow-van-de-ticketstraat)
    * [Tickets bestellen zonder javascript](#Tickets-bestellen-zonder-javascript)
 
+Wil je meer lezen over hoe we dit project hebben aangepakt? [Dat kan je hier doen!](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Plan-van-aanpak)
+
 ## De opdracht
 Onze opdrachtgever is Q42 samen met het Rijksmuseum.
 
