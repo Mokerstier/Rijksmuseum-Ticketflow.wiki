@@ -21,7 +21,7 @@ De opdracht is om de ticketflow van het Rijksmuseum te verbeteren op gebied van 
 
 Ook mag de algemene volgorde anders. Eigenlijk komt het er op neer dat we helemaal los mogen gaan. Wel moeten we met sommige punten rekening houden zoals dat het Rijksmuseum een shop-component wilt toevoegen. Dit soort wensen moeten we wel in ons achterhoofd houden. 
 
-De debriefing die wij hebben gemaakt voor deze opdracht kan je hier vinden: https://docs.google.com/presentation/d/1rhxgCs-4tJe0IvmQbdUTolULDeQaAlo0ushD4pV00qE/edit?usp=sharing
+[De debriefing die wij hebben gemaakt voor deze opdracht kan je hier vinden.](https://docs.google.com/presentation/d/1rhxgCs-4tJe0IvmQbdUTolULDeQaAlo0ushD4pV00qE/edit?usp=sharing)
 
 ## Wie? Wat? Waar?
 De ticketflow moet gemaakt worden voor iedereen. Het doel is dat iedereen een ticket kan bestellen op de website van het Rijksmuseum. Dit moet ook kunnen zonder enige moeite of irritaties. Verder moeten we er rekening mee houden dat deze actie, het bestellen van een ticket, overal kan gebeurden. Juist in de tijd van Corona waar je niet aan de kassa tickets kan kopen. Gebruikers zullen tickets thuis op de bank met hun tablet doen of buiten voor het museum op hun mobiel in de zon (of regen).
