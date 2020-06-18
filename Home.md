@@ -11,5 +11,7 @@
 - [Screenreader onderzoek van de huidige ticketflow](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Ticketflow-screen-reader-toetsenbord-onderzoek)
 - [Aria onderzoek, welke kunnen wij gebruiken voor in het project?](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Wat-kunnen-wij-gebruiken-om-het-toegankelijker-te-maken-(met-aria))
 
-## Overig
+## Presentaties
+- [Debriefing]()
+- [Eind presentatie]()
 
