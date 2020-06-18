@@ -1,9 +1,5 @@
 # Aanpak
 
-## Tech-setup
-**Server**
-
-
 ## Data Management
 Vanuit de opdrachtgever hebben wij toegang gekregen tot `.csv` bestanden met daarin alle ticket en ticket-straat informatie. Wij hebben geprobeerd om met deze `.csv` bestanden te werken maar kregen onbetrouwbare resultaten na het parsen.
 We hebben er daarom voor gekozen om het bestand om te schrijven naar een `.json` bestand.
