@@ -15,3 +15,6 @@
 - [Debriefing]()
 - [Eind presentatie]()
 
+## Extra
+- [Huidige ticketflow](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Huidige-situatie)
+- [Plan van Aanpak]()
