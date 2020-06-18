@@ -146,5 +146,4 @@ Keuzes die je eeder hebt gemaakt komen in een lijstje te staan zodat je altijd k
 
 ![Schermafbeelding 2020-06-16 om 11 48 16](https://user-images.githubusercontent.com/45541885/84759735-6b31cd00-afc7-11ea-8725-512ce39f5803.png)
 
-<iframe src="https://drive.google.com/file/d/1dV3IDxs-gg50V2rfQWg4o9a91VITOYM-/preview" width="640" height="480"></iframe>
-[Demo video van de flow zonder js](https://drive.google.com/file/d/1dV3IDxs-gg50V2rfQWg4o9a91VITOYM-/preview)
+[Demo video van de flow zonder js](https://drive.google.com/file/d/1dV3IDxs-gg50V2rfQWg4o9a91VITOYM-/view?usp=sharing)
