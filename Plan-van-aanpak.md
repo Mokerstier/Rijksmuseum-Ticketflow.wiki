@@ -52,6 +52,19 @@ Omdat er veel configuratie opties zijn zijn hier de belangrijkste uitgelegd:
 ***
 
 ## Issues
+Wij maken veel gebruik van de issues in github. Dit is voor ons de makkelijkste manier om bij te houden wie wat gaat doen en wat er nog moet gebeuren. Dit is voor ons een belangrijke vorm van communicatie. 
+
+Per issue maken wij gebruik van de labels en wijzen wij onszelf of elkaar aan issues. Zo voorkomen wij dubbele code en verspilling van tijd. Dankzij de labels krijgen wij een goede indruk van wat er nog moet gebeuren in het project en waar het allemaal onder valt. 
+
+Dit zijn de labels waar we fanatiek veel gebruik van hebben gemaakt:
+- High prio
+- Low prio
+- Documentation
+- Enhancement
+- ARIA
+- Bug
+
+Anderhalve week voor de meesterproef hebben wij met elkaar gezeten en kritisch gekeken naar alle open issues. Deze hebben wij gecategoriseerd op “high prio” en “low prio”. Zo kregen wij een beter beeld van wat wij nog moesten doen voor de deadline en zorgde wij er niet voor dat we op kleine details gingen zitten die minder belangrijk waren. 
 
 ## Milestones
 Door middel van milestones willen wij subdoelen van het project in kaart brengen en progressie bijhouden. Dit helpt ons om het grote project in stappen op te delen en belangrijke functionaliteiten apart uit te werken en later te verbinden.
