@@ -64,3 +64,4 @@ Een voorbeeld van een milestone: [store formdata in localStorage](https://github
 ## Projects
 [Link naar project board](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/projects/1)
 ## Planning
+Wij hebben ons complete project gepland via github projects zie bovenstaande link.
