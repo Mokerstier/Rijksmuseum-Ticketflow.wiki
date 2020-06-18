@@ -46,9 +46,7 @@ Om het toegankelijk te maken zorgen wij ervoor dat we gebruik maken van semantis
 Om tot de oplossingen te komen die hieronder beschreven staan hebben we onder andere getest met gebruikers. Ook hebben wij onderzoek gedaan en zelf getest met en zonder screenreader. Alle bevindingen hebben we meegenomen, overwogen en wel of niet toegepast. 
 
 ### Toegankelijkheid toetsenbord
-
-[[embed url=https://drive.google.com/file/d/1Z6afRlBM9eTW78nkv96u-ky9IYICOvkd/preview]]
-<iframe src="https://drive.google.com/file/d/1Z6afRlBM9eTW78nkv96u-ky9IYICOvkd/preview" width="640" height="480"></iframe>
+[Demo video van de screenreader]()
 
 #### Alles met de tab bereikbaar maken
 Tijdens het testen met zowel Hannes als Roger kwamen we erachter dat ze allebei bepaalde toetsenbord triggers verwachtte die er niet waren. Zo wilde ze met de tab alles kunnen bereiken. Ook in een fieldset met radio buttons. Zij wisten niet dat je daarin moet navigeren met de pijltjes en raakte daar dan ook verdwaald. Wij wilden dit oplossen alleen is dit helaas niet mogelijk. Het is de standaardregel dat je navigeert met pijltjes over radio buttons heen en je kan het nooit met de tab bereiken. Daarom hebben wij gekozen voor een andere oplossing. Door in de legend een aria-label te plaatsen met onder andere instructies hoe je verder moet navigeren, willen wij ervoor zorgen dat dit nu voor de meeste mensen duidelijk wordt. Zodra je voor het eerst op een groep radio buttons komt hoor je dankzij de aria-labels op de legends dit: “Op welke datum wil je komen? Kies uit 6 beschikbare opties met de pijltjes toetsen.” Hiermee willen wij instructies geven aan de gebruiker zodat hij door kan gaan met iets selecteren zonder dat hij verdwaald raakt. De gebruiker hoort ook gelijk hoeveel beschikbare opties er zijn zodat hij weet wat hij kan verwachten. 
