@@ -17,4 +17,4 @@
 
 ## Extra
 - [Huidige ticketflow](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Huidige-situatie)
-- [Plan van Aanpak]()
+- [Plan van Aanpak](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Plan-van-aanpak)
