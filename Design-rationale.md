@@ -46,6 +46,8 @@ Om het toegankelijk te maken zorgen wij ervoor dat we gebruik maken van semantis
 Om tot de oplossingen te komen die hieronder beschreven staan hebben we onder andere getest met gebruikers. Ook hebben wij onderzoek gedaan en zelf getest met en zonder screenreader. Alle bevindingen hebben we meegenomen, overwogen en wel of niet toegepast. 
 
 ### Toegankelijkheid toetsenbord
+
+[[embed url=https://drive.google.com/file/d/1Z6afRlBM9eTW78nkv96u-ky9IYICOvkd/preview]]
 <iframe src="https://drive.google.com/file/d/1Z6afRlBM9eTW78nkv96u-ky9IYICOvkd/preview" width="640" height="480"></iframe>
 
 #### Alles met de tab bereikbaar maken
