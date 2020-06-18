@@ -139,7 +139,6 @@ Een van de dingen die wij opmerkte in het proces was dat je geen tickets kan bes
 Dit hebben wij opgelost door alle data van de bestelling op te slaan op de server. Hierdoor moesten we ook een andere date picker flow creëren die niet zo toegankelijk is voor de screen reader maar omdat de screen reader niet werkt zonder javascript is dit geen probleem. 
 
 Nu moet de gebruiker een paar “extra” stappen doorlopen die je normaal gesproken op 1 pagina hebt staan. Ook de stappen zelf zijn iets anders. Je geeft eerst aan in welke maand je wilt komen. Vervolgens kies je een dag. Dit zijn alle beschikbare dagen in de maand. Dit kan wat overweldigend overkomen. Als laatste kies je een tijd. Ook dit is een lange lijst met keuzes. De informatie blijft wel te overzien en behapbaar maar het is wel een mooie enhancement als je wel javascript aan hebt staan. 
-CODE!!! EN FOTOS!!!!
 
 Keuzes die je eeder hebt gemaakt komen in een lijstje te staan zodat je altijd kan zien wat je hebt gekozen.
 
