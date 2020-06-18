@@ -58,7 +58,9 @@ Omdat er veel configuratie opties zijn zijn hier de belangrijkste uitgelegd:
 ## Issues
 
 ## Milestones
-
+Door middel van milestones willen wij subdoelen van het project in kaart brengen en progressie bijhouden. Dit helpt ons om het grote project in stappen op te delen en belangrijke functionaliteiten apart uit te werken en later te verbinden.
+Door key feutures op te delen in kleinere stappen (issues) kunnen gericht code schrijven en per issue een probleem oplossen.
+Een voorbeeld van een milestone: [store formdata in localStorage](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/milestone/5)
 ## Projects
 [Link naar project board](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/projects/1)
 ## Planning
