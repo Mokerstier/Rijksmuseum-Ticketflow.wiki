@@ -134,6 +134,8 @@ Wat we ook hebben veranderd is de tweede stap van de ticketflow. Deze bestond ui
 Onze ticketflow heeft wel meer stappen maar is per stap rustiger en overzichtelijker.
 
 ### Tickets bestellen zonder javascript
+[Demo video van de flow zonder js](https://drive.google.com/file/d/1dV3IDxs-gg50V2rfQWg4o9a91VITOYM-/view?usp=sharing)
+
 Een van de dingen die wij opmerkte in het proces was dat je geen tickets kan bestellen zonder javascript. Dit vonden wij wel belangrijk, je maakt tenslotte een ticketflow voor iedereen. Ook voor mensen met een slechte verbinding. 
 
 Dit hebben wij opgelost door alle data van de bestelling op te slaan op de server. Hierdoor moesten we ook een andere date picker flow creëren die niet zo toegankelijk is voor de screen reader maar omdat de screen reader niet werkt zonder javascript is dit geen probleem. 
@@ -143,5 +145,3 @@ Nu moet de gebruiker een paar “extra” stappen doorlopen die je normaal gespr
 Keuzes die je eeder hebt gemaakt komen in een lijstje te staan zodat je altijd kan zien wat je hebt gekozen.
 
 ![Schermafbeelding 2020-06-16 om 11 48 16](https://user-images.githubusercontent.com/45541885/84759735-6b31cd00-afc7-11ea-8725-512ce39f5803.png)
-
-[Demo video van de flow zonder js](https://drive.google.com/file/d/1dV3IDxs-gg50V2rfQWg4o9a91VITOYM-/view?usp=sharing)
