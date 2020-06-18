@@ -89,8 +89,6 @@ De datepicker is helemaal gelinkt met de api en zo over te nemen als het Rijksmu
 
 ![Schermafbeelding 2020-06-16 om 11 51 59](https://user-images.githubusercontent.com/45541885/84760267-13479600-afc8-11ea-9e90-f3f5803fdb63.png)
 
-AANVULLEN + FOTOS
-
 ### Groepssamenstelling
 De groepssamenstelling van het Rijksmuseum was niet zo handig opgesteld. Zoals bij het probleem al vermeld moest dit component toegankelijker en duidelijker worden. Niet alleen voor mensen die werken met een screenreader maar voor iedereen. 
 
