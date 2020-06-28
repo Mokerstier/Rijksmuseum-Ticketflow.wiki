@@ -13,6 +13,7 @@ Redesign de ticketflow van Rijksmuseum en zorg dat deze eenvoudig en voor iedere
    * [Groepssamenstelling](#Groepssamenstelling)
    * [De flow van de ticketstraat](#De-flow-van-de-ticketstraat)
    * [Tickets bestellen zonder javascript](#Tickets-bestellen-zonder-javascript)
+* [Product biografieën](#Product-biografieën)
 
 Wil je meer lezen over hoe we dit project hebben aangepakt? [Dat kan je hier doen!](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Plan-van-aanpak)
 
@@ -147,3 +148,8 @@ Nu moet de gebruiker een paar “extra” stappen doorlopen die je normaal gespr
 Keuzes die je eeder hebt gemaakt komen in een lijstje te staan zodat je altijd kan zien wat je hebt gekozen.
 
 ![Schermafbeelding 2020-06-16 om 11 48 16](https://user-images.githubusercontent.com/45541885/84759735-6b31cd00-afc7-11ea-8725-512ce39f5803.png)
+
+### Product biografieën
+- [Wouter van der Heijde]()
+- [Mohamad Al Ghorani]()
+- [Manouk Kappé](https://github.com/ManoukK/meesterproef-1920)
