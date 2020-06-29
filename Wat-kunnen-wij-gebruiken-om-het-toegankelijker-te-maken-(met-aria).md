@@ -53,3 +53,9 @@ Dit verschilt niet veel van de descripedby. Het legt de relatie tussen verschill
 ##### voor required inputs in onze formulieren
 In dit artikel word er uitgelegd hoe we met error messages en screenreader om kunnen gaan. Er worden 2 manier uitgelicht die voor ons wellicht handig zijn
 https://hiddedevries.nl/en/blog/2017-04-04-how-to-make-inline-error-messages-accessible
+
+### aria-hidden
+##### Gebruikt om sommige onderdelen onzichtbaar te maken voor de screenreader
+We kunnen deze misschien gebruiken om onze buttons onzichtbaar te maken voor de screenreader.
+> UPDATE: We hebben aria-hidden niet gebruikt, in plaats daarvan hebben we de buttons omgeschreven naar div.
+> aria-hidden op buttons geeft verschillende uitkomsten cross-browser
