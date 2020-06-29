@@ -151,5 +151,5 @@ Keuzes die je eeder hebt gemaakt komen in een lijstje te staan zodat je altijd k
 
 ### Product biografieën
 - [Wouter van der Heijde]()
-- [Mohamad Al Ghorani]()
+- [Mohamad Al Ghorani](https://github.com/MohamadAlGhorani/meesterproef-1920/wiki)
 - [Manouk Kappé](https://github.com/ManoukK/meesterproef-1920)
