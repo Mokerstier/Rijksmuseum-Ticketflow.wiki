@@ -36,10 +36,21 @@ https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/
 Hiermee kan de screenreader aan geven dat er een knop of link is, alleen dat deze (nog) niet beschikbaar is. Dit kunnen wij goed gebruiken in de navigatie maar ook in de "ga verder" knoppen als nog niet alles is in gevuld. In dit (https://a11y-101.com/development/aria-disabled) artikel staat hoe we ervoor kunnen zorgen dat als iets in een form veranderd dat de aria veranderd en dat de gebruiker hie rop de hoogde word gesteld. Zij gebruiken hiervoor aria-live="assertive" maar je kan beter aria-live="polite" gebruiken. Deze leest pas de knop voor zodra iemand klaar is met typen of klikken. Het eerste word gelijk geactiveerd wat misschien rommelig kan klinken. 
 
 https://www.w3.org/TR/wai-aria-1.1/#aria-disabled
+### aria-live
+This attribute will tell the screen reader how important this change really is.
+
+#### polite
+By giving it the polite value you tell the screen reader: This is important but you can inform the user while he is not busy navigating or consuming other information. So when the user is idle the change event will still trigger the update of the shopping list. Keep the user in control and do not overthrow them with information from continuously updates.
+
+#### off
+This is the default setting which is great because you don't have to worry everything starts screaming to the user.
+
+#### assertive
+You should never use this on a shopping cart especially when a user can select a number of items. The screen reader will then annoy the user with endless bloat on information changes. This is a real bad experience imagine someone speaking in your ear every time you add one item of the same product in your order.
 
 ### aria-invalid
 ##### Voor formulieren die niet goed zijn ingevuld 
-Dit geeft aan wanneer een input niet goed is ingevuld. Deze melding heeft verschillende feedbacks punten zoals false, true, grammer en spelling. Alles wat daarbuiten valt moet onder true vallen. NDM geeft een aantal voorbeelden hoe je dit kan gaan toepassen: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_aria-invalid_attribute
+Dit geeft aan wanneer een input niet goed is ingevuld. Deze melding heeft verschillende feedbacks punten zoals false, true, grammer en spelling. Alles wat daarbuiten valt moet onder true vallen. MDN geeft een aantal voorbeelden hoe je dit kan gaan toepassen: [MDN](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_aria-invalid_attribute)
 
 #### aria-label
 ##### Voor de plus/min knoppen, (totaal)prijzen, donaties
